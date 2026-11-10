@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>shotGun</title>
+  <meta name="description" content="shotGun: numbered screenshots, region captures and screen recordings for Windows, from global hotkeys. Free to download and use.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../assets/site.css">
+  <!-- visit counter: GoatCounter (no cookies, nothing personal) -->
+  <script data-goatcounter="https://ninelivessoftware.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</head>
+<body>
+  <div class="wrap">
+    <p style="margin-top:24px"><a href="../../">&larr; Nine Lives Software</a></p>
+    <h1>shotGun</h1>
+    <p><span class="badge">v0.5.0</span><span class="note">Windows 10 &amp; 11 &middot; free to download and use &middot; by Pieter De Villiers</span></p>
+
+    <img class="hero" src="docs/images/screen.png" alt="shotGun's Screen tab: the active profile, the monitors and the capture area">
+
+    <p>shotGun takes numbered screenshots of a whole monitor or a fixed part of it with one key
+      press, records the screen with its sound to MP4, and lets you mark up a capture before
+      saving it. It sits in the system tray and works from global hotkeys, so you keep working
+      in your own app while you capture.</p>
+    <p>Set up a profile for each job - a meeting window saved to one folder, a recording area
+      to another - and switch between them with a click or a key.</p>
+
+    <div class="buttons">
+      <a class="btn primary" href="https://github.com/phonie-bytes/nine-lives-software/releases/download/shotgun-v0.5.0/shotgun-0.5.0-windows.exe" data-goatcounter-click="shotgun-download-windows">DOWNLOAD FOR WINDOWS</a>
+      <a class="btn" href="docs/MANUAL.html">MANUAL</a>
+      <a class="btn" href="docs/shotGun-manual.pdf" data-goatcounter-click="shotgun-manual-pdf">MANUAL (PDF)</a>
+    </div>
+    <p class="note">The download is a single .exe (no installer): put it in a folder of your own and run it.
+      Windows may warn that it's from an unknown publisher - choose "More info" then "Run anyway".
+      Screenshots need nothing else. Recording to MP4 needs <a href="https://ffmpeg.org/">ffmpeg</a>,
+      which shotGun doesn't include: install it with <code>winget install ffmpeg</code>, or put
+      <code>ffmpeg.exe</code> next to <code>shotgun.exe</code>. Without it, recordings are kept as
+      PNG frames.</p>
+
+    <h2>What it does</h2>
+    <ul>
+      <li>Full screen or a region, on any monitor - mixed scaling included. One key (F9) per capture.</li>
+      <li>Drag-select the region on a frozen screen, with a magnifier for the last pixel.</li>
+      <li>Quick Region Capture: drag, then mark it up - arrows, boxes, highlighter, text, blur,
+        redact and numbered steps - and save or copy.</li>
+      <li>Numbered files and sessions: your folder, prefix, start number and digits.
+        PNG, JPEG, BMP or WebP.</li>
+      <li>Profiles, each with its own monitor, region, folder and counter; switch from the window,
+        the tray or Ctrl+Alt+1 to 9.</li>
+      <li>Screen recording to MP4 with the computer's sound. A red border shows what's being
+        recorded and stays out of the video.</li>
+      <li>History of the session: open, show in Explorer, copy; copy a recording as a file to
+        paste into a chat or an email. Bundle screenshots into one PDF.</li>
+      <li>Runs from the tray, starts with Windows if you like, and every hotkey can be changed.</li>
+    </ul>
+
+    <div class="shots smooth">
+      <a href="docs/images/output.png"><img src="docs/images/output.png" alt="The Output tab: folder, prefix, numbering and format"></a>
+      <a href="docs/images/profiles.png"><img src="docs/images/profiles.png" alt="Manage Profiles: screenshot and video profiles"></a>
+      <a href="docs/images/history.png"><img src="docs/images/history.png" alt="The History tab: screenshots and recordings"></a>
+      <a href="docs/images/hotkeys.png"><img src="docs/images/hotkeys.png" alt="The Hotkeys tab"></a>
+      <a href="docs/images/settings.png"><img src="docs/images/settings.png" alt="The Settings tab: tray, startup, recording and ffmpeg"></a>
+      <a href="docs/images/new-session.png"><img src="docs/images/new-session.png" alt="Starting a new session: folder, prefix and start number"></a>
+    </div>
+
+    <h2>Docs</h2>
+    <ul>
+      <li><a href="docs/MANUAL.html">User manual</a> - install, every tab, hotkeys, the annotation editor,
+        profiles, recording, troubleshooting (also as a <a href="docs/shotGun-manual.pdf">PDF</a>)</li>
+      <li><a href="docs/THIRD-PARTY.html">Third-party notices</a> - the open-source parts shotGun is built with
+        (also in the app: About, Third-party notices)</li>
+    </ul>
+
+    <footer>
+      <p>&copy; 2026 Nine Lives Software. All rights reserved. Free to download and use; not to
+        redistribute, modify or sell. Idea, design and development by Pieter De Villiers, with the
+        assistance of Claude and other tools.</p>
+      <p>Built with Rust and egui; see the <a href="docs/THIRD-PARTY.html">third-party notices</a>.</p>
+      <p>Visits are counted anonymously with <a href="https://www.goatcounter.com/">GoatCounter</a> -
+        no cookies, nothing personal stored.</p>
+    </footer>
+  </div>
+</body>
+</html>

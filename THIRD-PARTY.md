@@ -10,3 +10,9 @@ The browser editions published here include:
 | [quad-storage](https://github.com/optozorax/quad-storage) `quad-storage.js` (c) optozorax | saving games in the browser's local storage | MIT / Apache-2.0 |
 
 The games themselves are built with [macroquad](https://github.com/not-fl3/macroquad) (MIT / Apache-2.0) and Rust.
+
+## shotGun
+
+shotGun's notices (the Rust crates and fonts compiled into `shotgun.exe`) are in
+[software/shotgun/docs/THIRD-PARTY.md](software/shotgun/docs/THIRD-PARTY.md), and in the app itself
+(About, Third-party notices). shotGun does not ship ffmpeg.

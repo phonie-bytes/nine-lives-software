@@ -11,12 +11,17 @@ The public home of Nine Lives Software's games, published with GitHub Pages:
 | (to compare) | Release 1: Act One (v5.4.4) | [in your browser](https://phonie-bytes.github.io/nine-lives-software/games/noir/release-1/play/) | [Windows .exe](https://github.com/phonie-bytes/nine-lives-software/releases/tag/noir-v5.4.4) | [manual](https://phonie-bytes.github.io/nine-lives-software/games/noir/release-1/docs/MANUAL.html) |
 | HedgeRow | Proof of concept (v0.12.4) | [in your browser](https://phonie-bytes.github.io/nine-lives-software/games/hedgerow/play/) | [Windows .exe and Linux .tar.gz](https://github.com/phonie-bytes/nine-lives-software/releases/tag/hedgerow-v0.12.4) | [manual](https://phonie-bytes.github.io/nine-lives-software/games/hedgerow/docs/MANUAL.html), [walkthrough](https://phonie-bytes.github.io/nine-lives-software/games/hedgerow/docs/WALKTHROUGH.html) |
 
-This repository holds only the **published** games (built files, manuals, pictures).
-The games' source code is kept privately.
+| Software | Release | Download | Docs |
+|---|---|---|---|
+| shotGun (screenshots and screen recording, Windows) | v0.5.0 | [Windows .exe](https://github.com/phonie-bytes/nine-lives-software/releases/tag/shotgun-v0.5.0) | [manual](https://phonie-bytes.github.io/nine-lives-software/software/shotgun/docs/MANUAL.html), [PDF](https://phonie-bytes.github.io/nine-lives-software/software/shotgun/docs/shotGun-manual.pdf) |
+
+This repository holds only the **published** games and software (built files, manuals, pictures).
+Their source code is kept privately.
 
 - `index.html` - the studio page
 - `games/<game>/` - each game: its page, `play/` (the browser edition), `docs/` (manual, walkthrough, history)
-- Windows builds are attached to this repository's [Releases](https://github.com/phonie-bytes/nine-lives-software/releases)
+- `software/<name>/` - each piece of software: its page and `docs/` (manual, PDF, third-party notices)
+- Windows builds (games and software) are attached to this repository's [Releases](https://github.com/phonie-bytes/nine-lives-software/releases)
 
 Idea, design and development by Pieter De Villiers, with the assistance of Claude and other tools.
 &copy; 2026 Nine Lives Software. All rights reserved - see [LICENSE.md](LICENSE.md) and [THIRD-PARTY.md](THIRD-PARTY.md).
