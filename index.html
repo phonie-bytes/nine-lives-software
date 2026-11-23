@@ -17,15 +17,17 @@
       <img src="images/studio-logo.png" alt="A cat on a rooftop in front of the moon">
       <h1>NINE LIVES SOFTWARE</h1>
       <div class="tagline">adventures worth dying for</div>
+      <nav class="top"><a href="#games">GAMES</a><a href="#software">SOFTWARE</a><a href="#docs">DOCS</a><a href="#studio">THE STUDIO</a></nav>
     </header>
 
-    <h2>Games</h2>
+    <section class="studio-sec" id="games">
+    <div class="sec-head"><h2>Games</h2><p class="note">Play them in your browser</p></div>
     <div class="games">
       <div class="card">
         <a href="games/noir/"><img src="games/noir/docs/images/title.png" alt="NOIR: The Midnight Ledger title screen"></a>
         <div class="body">
           <h3><a href="games/noir/">NOIR: The Midnight Ledger</a></h3>
-          <p><span class="badge">Release 4</span><span class="note">Act One &middot; browser, phone &amp; Windows &middot; Release 1 kept to compare</span></p>
+          <p class="meta"><span class="badge">Release 4</span><span class="note">Act One &middot; browser, phone &amp; Windows &middot; Release 1 kept to compare</span></p>
           <p>Port Harlow, 1947. Your partner was fished out of the harbor - and he couldn't swim.
             A Sierra-style point-and-click detective story in black, white and one shade of red.</p>
           <div class="buttons">
@@ -39,7 +41,7 @@
         <a href="games/hedgerow/"><img src="games/hedgerow/docs/images/splash.png" alt="HedgeRow: the Nine Lives cat on a fence post at sunrise over a farm"></a>
         <div class="body">
           <h3><a href="games/hedgerow/">HedgeRow</a></h3>
-          <p><span class="badge">Proof of concept</span><span class="note">Still being designed and built &middot; browser, Windows &amp; Linux</span></p>
+          <p class="meta"><span class="badge">Proof of concept</span><span class="note">Still being designed and built &middot; browser, Windows &amp; Linux</span></p>
           <p>Thirty days, a field and six hens - and nature fights back. Crows, a fox and hail.
             A farming sim with a tower-defence streak: protect the farm without wrecking the land.</p>
           <div class="buttons">
@@ -57,13 +59,16 @@
       </div>
     </div>
 
-    <h2>Software</h2>
+    </section>
+
+    <section class="studio-sec" id="software">
+    <div class="sec-head"><h2>Software</h2><p class="note">Tools for Windows</p></div>
     <div class="games software">
       <div class="card">
         <a href="software/shotgun/"><img class="smooth" src="software/shotgun/docs/images/screen.png" alt="shotGun's Screen tab: the active profile, the monitors and the capture area"></a>
         <div class="body">
           <h3><a href="software/shotgun/">shotGun</a></h3>
-          <p><span class="badge">v0.5.0</span><span class="note">Windows &middot; free to download and use</span></p>
+          <p class="meta"><span class="badge">v0.5.0</span><span class="note">Windows &middot; free to download and use</span></p>
           <p>Numbered screenshots of a monitor or a region with one key, screen recordings with
             sound, and a quick mark-up before you save. Runs from the tray.</p>
           <div class="buttons">
@@ -75,19 +80,39 @@
       </div>
     </div>
 
-    <h2>Docs</h2>
-    <ul>
-      <li><strong>NOIR: The Midnight Ledger</strong> -
-        <a href="games/noir/docs/MANUAL.html">player's manual</a> (no spoilers) &middot;
-        <a href="games/noir/docs/WALKTHROUGH.html">walkthrough</a> (spoilers)</li>
-      <li><strong>HedgeRow</strong> -
-        <a href="games/hedgerow/docs/MANUAL.html">player's manual</a> &middot;
-        <a href="games/hedgerow/docs/WALKTHROUGH.html">walkthrough</a> (a Golden Acres season)</li>
-      <li><strong>shotGun</strong> -
-        <a href="software/shotgun/docs/MANUAL.html">user manual</a> &middot;
-        <a href="software/shotgun/docs/shotGun-manual.pdf">PDF</a></li>
-    </ul>
+    </section>
 
+    <section class="studio-sec" id="docs">
+    <div class="sec-head"><h2>Docs</h2></div>
+    <div class="docs">
+      <div class="doc">
+        <span class="kind">Game</span>
+        <h3>NOIR: The Midnight Ledger</h3>
+        <ul>
+          <li><a href="games/noir/docs/MANUAL.html">Player's manual</a><span class="note">no spoilers</span></li>
+          <li><a href="games/noir/docs/WALKTHROUGH.html">Walkthrough</a><span class="note">spoilers</span></li>
+        </ul>
+      </div>
+      <div class="doc">
+        <span class="kind">Game</span>
+        <h3>HedgeRow</h3>
+        <ul>
+          <li><a href="games/hedgerow/docs/MANUAL.html">Player's manual</a></li>
+          <li><a href="games/hedgerow/docs/WALKTHROUGH.html">Walkthrough</a><span class="note">a Golden Acres season</span></li>
+        </ul>
+      </div>
+      <div class="doc">
+        <span class="kind">Software</span>
+        <h3>shotGun</h3>
+        <ul>
+          <li><a href="software/shotgun/docs/MANUAL.html">User manual</a></li>
+          <li><a href="software/shotgun/docs/shotGun-manual.pdf">User manual (PDF)</a></li>
+        </ul>
+      </div>
+    </div>
+    </section>
+
+    <section class="studio-sec studio-text" id="studio">
     <h2>The studio</h2>
     <p>Nine Lives Software makes games and software. The games so far: a detective story and a
       farm where nature fights back. Every picture, note and word in them is generated in code.</p>
@@ -99,6 +124,7 @@
       The first one we're sharing is shotGun, a screenshot and screen-recording tool for Windows.</p>
     <p>Idea, design and development by <strong>Pieter De Villiers</strong>, with the assistance of
       Claude and other tools.</p>
+    </section>
 
     <footer>
       <p>&copy; 2026 Nine Lives Software. All rights reserved.</p>
