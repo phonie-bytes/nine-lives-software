@@ -216,7 +216,7 @@ These hotkeys work everywhere, so shotGun takes them away from other apps while 
 ## The tray icon and hiding the window
 
 - **Left-click** the tray icon to show or hide the window.
-- **Right-click** it for the menu: **Show / Hide shotGun**, **Capture Region**, **Start New Session**, **Switch Profile** and **Exit shotGun**.
+- **Right-click** it for the menu: **Show / Hide shotGun**, **Quick Capture** (the same as **F9**), **Capture Region** (drag a box, the same as **Ctrl+Alt+Home**), **Start New Session**, **Switch Profile** and **Exit shotGun**.
 
 If the window ever seems lost, press **Ctrl+Alt+Insert**, or start shotGun again: either brings the window back.
 
