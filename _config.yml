@@ -7,5 +7,4 @@ exclude:
   - CLAUDE.md
   - README.md
   - THIRD-PARTY.md
-  - LICENSE.md
   - licenses

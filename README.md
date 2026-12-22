@@ -25,7 +25,9 @@ Their source code is kept privately.
 - Windows builds (games and software) are attached to this repository's [Releases](https://github.com/phonie-bytes/nine-lives-software/releases)
 
 Idea, design and development by Pieter De Villiers, with the assistance of Claude and other tools.
-&copy; 2026 Nine Lives Software. All rights reserved - see [LICENSE.md](LICENSE.md) and [THIRD-PARTY.md](THIRD-PARTY.md).
+&copy; 2026 Nine Lives Software. All rights reserved. The games and software are **free for personal use** under the
+Nine Lives Software Personal Use Licence - see [LICENSE.md](LICENSE.md) (published as
+[LICENSE.html](https://phonie-bytes.github.io/nine-lives-software/LICENSE.html)) and [THIRD-PARTY.md](THIRD-PARTY.md).
 
 *Our games are works of fiction. Names, characters, businesses, places, events and incidents are either
 the products of the author's imagination or used in a fictitious manner. Any resemblance to actual persons,
