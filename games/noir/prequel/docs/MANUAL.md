@@ -40,7 +40,9 @@ On the title screen:
 - **NEW GAME** starts Eddie's night straight away.
 - **CONTINUE** picks up from the autosave (made every time you enter a room).
 - **LOAD GAME** opens your ten save slots.
-- **ABOUT** shows who made the game.
+- **ABOUT** shows who made the game. **LICENCE** and **NOTICES** show the licence and the
+  open-source notices; they scroll with the mouse wheel, the arrow keys or PgUp / PgDn, and
+  **BACK** or Esc goes back.
 - **QUIT** closes the game (in the browser, just close the tab). (In the middle of a game, Esc
   opens the menu, which can take you back to the title.)
 
@@ -183,3 +185,11 @@ Hold it sideways - NOIR plays in landscape (held upright, it asks you to turn it
 
 The night ends with a card for what comes next: *NOIR: The Midnight Ledger*, Case 1, where Sam
 Kane wakes up to the news and goes looking for who killed his partner. It's its own game.
+
+---
+
+## Licence
+
+This game is free for personal use, under the Nine Lives Software Personal Use Licence. Read it
+in the game with **ABOUT > LICENCE**. The game uses some open-source parts; their notices are
+under **ABOUT > NOTICES**.

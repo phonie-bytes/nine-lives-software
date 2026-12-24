@@ -93,3 +93,19 @@ section.studio-sec { scroll-margin-top: 16px; }
 header.studio img { width: min(520px, 100%); }
 #studio { margin-top: 16px; }
 @media (max-width: 480px) { h1 { font-size: 1.6rem; } .sec-head .note { width: 100%; } }
+
+/* NOIR, the series: the strip at the top of each NOIR page, and the line over the studio's cards */
+nav.series { display: flex; flex-wrap: wrap; gap: 6px 8px; align-items: center; margin: 18px 0 6px; font-size: 0.85rem; }
+nav.series .kicker { color: var(--paper); font-weight: 700; letter-spacing: 0.2em; margin-right: 6px; }
+nav.series a, nav.series span.step { border: 1px solid var(--line); padding: 4px 10px; text-decoration: none; color: var(--dim); }
+nav.series a:hover { color: var(--paper); border-color: #4a4850; }
+nav.series .here { color: var(--paper); border-color: var(--red); }
+nav.series span.step.soon { border-style: dashed; }
+.series-line { margin: 8px 0 14px; color: var(--dim); }
+.series-line strong { color: var(--paper); letter-spacing: 0.08em; }
+.hero-shot { width: 100%; border: 1px solid var(--line); image-rendering: pixelated; display: block; }
+.hero-shot.smooth { image-rendering: auto; }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin: 18px 0; }
+.facts div { border: 1px solid var(--line); border-top: 2px solid var(--red); background: var(--panel); padding: 10px 12px; }
+.facts b { display: block; font-size: 1.3rem; color: var(--paper); }
+.facts span { color: var(--dim); font-size: 0.85rem; }

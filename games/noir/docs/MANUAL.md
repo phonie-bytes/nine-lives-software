@@ -1,6 +1,6 @@
 # NOIR: The Midnight Ledger - Player's Manual
 
-*A Nine Lives Software game. Designed by Pieter De Villiers.*
+*A Nine Lives Software game. Idea, design and development by Pieter De Villiers, with the assistance of Claude and other tools.*
 
 ![Title screen](images/title.png)
 
@@ -36,11 +36,20 @@ all began - click or press any key to skip either.
 
 On the title screen:
 
-- **NEW GAME** asks for a difficulty (**Easy / Normal / Hard** - see *Difficulty* below);
-  then **BEGIN THE CASE**: find out who killed Eddie. Seven locations, 100 points.
+- **NEW GAME** first asks which story: **PREQUEL, Last Call for Eddie Walsh** (Eddie's last
+  night, played as Eddie - it starts straight away), or **CASE 1, The Midnight Ledger** (press
+  **1** or **2**, or click). In the prequel there's no score and no honor - the time of night is
+  where the score would be - and nothing you do can save Eddie; it ends with the way into Case 1.
+- For Case 1 it then asks for a difficulty and how much of the story you want:
+  - **Easy / Normal / Hard** - see *Difficulty* below.
+  - **Act One Only** - find out who killed Eddie. Ends at Pier 9. 100 points.
+  - **The Full Story** - acts one and two (Act Two is *The Bluecoat*). Six more locations,
+    200 points, several endings.
 - **CONTINUE** picks up from the autosave (made every time you enter a room).
 - **LOAD GAME** opens your ten save slots.
-- **ABOUT** shows who made the game, and the end credits.
+- **ABOUT** shows who made the game, and has buttons for the end credits (**CREDITS**), the
+  licence (**LICENCE**) and the open-source notices (**NOTICES**). The licence and the notices
+  scroll with the mouse wheel, the arrow keys or PgUp / PgDn; **BACK** or Esc goes back.
 - **QUIT** closes the game (in the browser, just close the tab). (In the middle of a game, Esc opens the menu, which can take you
   back to the title.)
 
@@ -101,7 +110,8 @@ stuck, start there.
 
 The notebook has a second page, **PEOPLE** (click the tab at the top): everyone who's told you
 something - their face, who they are, and what they said, the latest first. People lie, so put
-what they said side by side and look for what doesn't fit.
+what they said side by side and look for what doesn't fit. It shows eight people a page: when
+more have talked, **BACK** and **MORE** turn the page ("page 1 of 2").
 
 ![The PEOPLE page](images/notebook_people.png)
 
@@ -238,6 +248,12 @@ again. Delete asks before it throws anything away.
 Saves live in `%APPDATA%\NoirMidnightLedger\` on Windows (`./saves` elsewhere). In the browser
 they stay in that browser (clearing its site data deletes them).
 
+Each NOIR game keeps its own ten slots in that folder: this one uses `slot1.sav` to
+`slot10.sav`, and *Blood on the Ceiling* (Case 2) uses `c2slot1.sav` to `c2slot10.sav`. The Load
+screen lists only this game's saves. When you finish Case 1, its ending is kept there too
+(`ending_case1.sav`). If it was one of Act Two's endings (the full story, to its finale),
+*Blood on the Ceiling* can carry on from it.
+
 ---
 
 ## Looks
@@ -324,3 +340,11 @@ They end with your score. (Rumour has it a certain name, typed at the very end, 
 tell you what you missed.)
 
 ![The cast](images/credits_cast.png)
+
+---
+
+## Licence
+
+This game is free for personal use, under the Nine Lives Software Personal Use Licence. Read it
+in the game with **ABOUT > LICENCE**. The game uses some open-source parts; their notices are
+under **ABOUT > NOTICES**.
